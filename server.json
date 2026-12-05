@@ -3,13 +3,47 @@
   "name": "com.exclusivedigits/phone-numbers",
   "title": "Exclusive Digits phone numbers",
   "description": "Search US local phone numbers for sale by city, area code, word, pattern or price.",
-  "version": "2.0.0",
+  "version": "2.0.3",
   "websiteUrl": "https://exclusivedigits.com/ai-assistants",
   "icons": [
-    { "src": "https://exclusivedigits.com/icon-192x192.png", "mimeType": "image/png", "sizes": ["192x192"] },
-    { "src": "https://exclusivedigits.com/icon-512x512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://exclusivedigits.com/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://exclusivedigits.com/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://exclusivedigits.com/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://exclusivedigits.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "runtime_version": "2.0.1",
+      "com.exclusivedigits/agent": {
+        "a2a_card": "https://exclusivedigits.com/.well-known/agent-card.json",
+        "a2a_documentation": "https://exclusivedigits.com/agent/a2a",
+        "authentication": "https://exclusivedigits.com/auth.md",
+        "oauth_resource": "https://exclusivedigits.com/.well-known/oauth-protected-resource/api",
+        "web_bot_auth": "https://exclusivedigits.com/.well-known/http-message-signatures-directory"
+      },
+      "com.exclusivedigits/commerce": {
+        "documentation": "https://exclusivedigits.com/agent/commerce",
+        "acp": "https://exclusivedigits.com/.well-known/acp.json",
+        "ucp": "https://exclusivedigits.com/.well-known/ucp",
+        "openapi": "https://exclusivedigits.com/openapi.json",
+        "inventory_remains_read_only": true
+      }
+    }
+  }
 }
