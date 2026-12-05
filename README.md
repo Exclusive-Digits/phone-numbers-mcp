@@ -71,7 +71,7 @@ claude mcp add --transport http exclusive-digits https://exclusivedigits.com/mcp
 | `chat_send` | Sends a message to our support for you, in your name, and starts or continues a conversation. |
 | `chat_replies` | Reads our replies in that conversation. |
 
-The search, lookup and status tools are marked read-only (`readOnlyHint`). `start_checkout`, `chat_send` and `chat_replies` are not.
+Every tool is marked read-only (`readOnlyHint`) except `start_checkout` and `chat_send`, which create a checkout or a message.
 
 ## Things to ask
 
