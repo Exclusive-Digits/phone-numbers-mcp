@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.exclusivedigits/phone-numbers",
   "title": "Exclusive Digits phone numbers",
-  "description": "Search US local phone numbers for sale by city, area code, word, pattern or price.",
-  "version": "2.0.3",
+  "description": "Search and check US local phone numbers for sale, get a payment link, check a transfer, ask support.",
+  "version": "2.0.4",
   "websiteUrl": "https://exclusivedigits.com/ai-assistants",
   "icons": [
     {
